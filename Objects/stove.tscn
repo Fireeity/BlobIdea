@@ -8,6 +8,8 @@
 [node name="Stove" type="Node2D" unique_id=1359563155]
 
 [node name="OvenArea" type="Area2D" parent="." unique_id=1206694360]
+collision_layer = 0
+collision_mask = 2
 script = ExtResource("1_m2s4e")
 
 [node name="Sprite2D" type="Sprite2D" parent="OvenArea" unique_id=1411096332]
