@@ -1,18 +1,22 @@
 [gd_scene format=3 uid="uid://dg8obir67wc4m"]
 
 [ext_resource type="Script" uid="uid://oma201r11em8" path="res://Scripts/character_body_2d.gd" id="1_fq5u1"]
-[ext_resource type="Texture2D" uid="uid://d2add4ie4b24o" path="res://icon.svg" id="1_w22c2"]
+[ext_resource type="Texture2D" uid="uid://cr6ropvbkd0vs" path="res://Art/TempArt/tempblob.PNG" id="2_fq5u1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(15.333335, 19.666668)
 
-[node name="Player" type="Node2D" unique_id=1578860202]
+[node name="Player" type="Node2D" unique_id=1578860202 groups=["Player"]]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=821187723]
+collision_layer = 2
 script = ExtResource("1_fq5u1")
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1971942009]
-texture = ExtResource("1_w22c2")
+scale = Vector2(0.22, 0.22)
+texture = ExtResource("2_fq5u1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=113101533]
+position = Vector2(2.861023e-06, 0)
 scale = Vector2(6, 6)
 shape = SubResource("RectangleShape2D_wvhbo")

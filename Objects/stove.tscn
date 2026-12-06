@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dtfox52ay7nk2"]
+
+[ext_resource type="Script" uid="uid://dvipvb3mgvho5" path="res://Scripts/oven_area.gd" id="1_m2s4e"]
+[ext_resource type="Texture2D" uid="uid://tufucl506xss" path="res://Art/TempArt/Oven.png" id="1_x1r15"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+
+[node name="Stove" type="Node2D" unique_id=1359563155]
+
+[node name="OvenArea" type="Area2D" parent="." unique_id=1206694360]
+script = ExtResource("1_m2s4e")
+
+[node name="Sprite2D" type="Sprite2D" parent="OvenArea" unique_id=1411096332]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_x1r15")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OvenArea" unique_id=1684060489]
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[connection signal="area_entered" from="OvenArea" to="OvenArea" method="_on_area_entered"]
+[connection signal="body_entered" from="OvenArea" to="OvenArea" method="_on_body_entered"]
+[connection signal="body_exited" from="OvenArea" to="OvenArea" method="_on_body_exited"]

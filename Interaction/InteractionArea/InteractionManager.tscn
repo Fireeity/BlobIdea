@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cfouvulj20owt"]
+
+[ext_resource type="Script" uid="uid://bra1ncc84lpq0" path="res://Scripts/interaction_manager.gd" id="1_70o37"]
+[ext_resource type="FontFile" uid="uid://bt3kcyt21ltw6" path="res://Art/Font/CuanoFreeBold-e9zDn.otf" id="1_l1i0a"]
+
+[node name="InteractionManager" type="Node2D" unique_id=1449921200]
+script = ExtResource("1_70o37")
+
+[node name="Label" type="Label" parent="." unique_id=1318727838]
+z_index = 20
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -62.5
+offset_right = 62.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_l1i0a")
+text = "[E] TO INTERACT"
+horizontal_alignment = 1
+vertical_alignment = 1
