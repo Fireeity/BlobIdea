@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c4f7fuwbkbt1k"]
+
+[ext_resource type="PackedScene" uid="uid://ba8vgbe4vcmd2" path="res://Scenes/camera.tscn" id="1_x4av3"]
+[ext_resource type="PackedScene" uid="uid://dg8obir67wc4m" path="res://Players/player.tscn" id="2_rpqi1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(52, 689)
+
+[node name="Node2D" type="Node2D" unique_id=2048520452]
+
+[node name="Camera" parent="." unique_id=628486816 instance=ExtResource("1_x4av3")]
+
+[node name="Player" parent="." unique_id=1578860202 instance=ExtResource("2_rpqi1")]
+
+[node name="BarrierColission" type="StaticBody2D" parent="." unique_id=1263598578]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BarrierColission" unique_id=2131104375]
+position = Vector2(-600, -4.5)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BarrierColission" unique_id=1608825702]
+position = Vector2(600, -4.5)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BarrierColission" unique_id=1771089458]
+position = Vector2(0, 380)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BarrierColission" unique_id=1328673831]
+position = Vector2(0, -380)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_wvhbo")
