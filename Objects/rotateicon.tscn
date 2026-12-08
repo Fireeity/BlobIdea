@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cd1487vw2ymcu"]
+
+[ext_resource type="Texture2D" uid="uid://d2add4ie4b24o" path="res://icon.svg" id="1_338kw"]
+[ext_resource type="Script" uid="uid://to26htiilmkp" path="res://Scripts/rotateicon.gd" id="1_w4xnn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wvhbo"]
+radius = 120.070816
+
+[node name="Node2D" type="Node2D" unique_id=257593685]
+script = ExtResource("1_w4xnn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=783006299]
+rotation = -1.5707964
+scale = Vector2(1.421875, 1.421875)
+texture = ExtResource("1_338kw")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1746278095]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1382151001]
+shape = SubResource("CircleShape2D_wvhbo")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1384131026]
+position = Vector2(150, 0)
+scale = Vector2(0.375, 0.375)
+texture = ExtResource("1_338kw")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

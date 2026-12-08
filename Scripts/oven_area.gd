@@ -2,6 +2,7 @@ extends Area2D
 
 var entered = false
 @onready var player = get_tree().get_first_node_in_group("Player")
+@onready var label = $LabelPopup
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -26,6 +27,8 @@ func _on_body_entered(body: Node2D) -> void:
 	print(get_tree())
 	if body.get_parent() == player:
 		entered = true
+		label.show()
+
 
 
 func _on_body_exited(body: Node2D) -> void:
@@ -33,6 +36,7 @@ func _on_body_exited(body: Node2D) -> void:
 	print("Body exited!")
 	if body.get_parent() == player:
 		entered = false
+		label.hide()
 
 func _physics_process(delta: float):
 	if entered == true:

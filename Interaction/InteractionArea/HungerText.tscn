@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dlffgu2r502gl"]
+
+[ext_resource type="FontFile" uid="uid://bt3kcyt21ltw6" path="res://Art/Font/CuanoFreeBold-e9zDn.otf" id="1_720oh"]
+[ext_resource type="Script" uid="uid://cbjeoy1xlc3q8" path="res://Scripts/HungerLabel.gd" id="2_7877q"]
+
+[node name="HungerText" type="Node2D" unique_id=995131323]
+
+[node name="Label" type="Label" parent="." unique_id=786319457]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -40.0
+offset_right = 40.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_720oh")
+theme_override_font_sizes/font_size = 100
+text = "Hunger: 100"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_7877q")
+
+[node name="Timer" type="Timer" parent="." unique_id=1970156751]
+wait_time = 2.5
+autostart = true
+
+[connection signal="timeout" from="Timer" to="Label" method="_on_timer_timeout"]
