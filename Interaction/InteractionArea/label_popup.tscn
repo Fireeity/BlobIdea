@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://88ymy1sgsmdl"]
 
-[ext_resource type="FontFile" uid="uid://bt3kcyt21ltw6" path="res://Art/Font/CuanoFreeBold-e9zDn.otf" id="1_u70ym"]
+[ext_resource type="FontFile" uid="uid://cg0vmkau183yo" path="res://Art/Font/VCR_OSD_MONO_1.001.ttf" id="1_u70ym"]
 
 [node name="LabelPopup" type="Node2D" unique_id=995131323]
 
@@ -14,6 +14,6 @@ offset_bottom = 23.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("1_u70ym")
 theme_override_font_sizes/font_size = 100
-text = "[E] TO USE"
+text = "-E-"
 horizontal_alignment = 1
 vertical_alignment = 1

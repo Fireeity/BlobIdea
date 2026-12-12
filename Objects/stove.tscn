@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dvipvb3mgvho5" path="res://Scripts/oven_area.gd" id="1_m2s4e"]
 [ext_resource type="Texture2D" uid="uid://tufucl506xss" path="res://Art/TempArt/Oven.png" id="1_x1r15"]
 [ext_resource type="PackedScene" uid="uid://88ymy1sgsmdl" path="res://Interaction/InteractionArea/label_popup.tscn" id="3_1tct2"]
+[ext_resource type="PackedScene" uid="uid://biob75uc3xiru" path="res://Interaction/InteractionArea/timerlabel.tscn" id="4_xlkl5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 
@@ -23,7 +24,12 @@ shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="LabelPopup" parent="OvenArea" unique_id=995131323 instance=ExtResource("3_1tct2")]
 visible = false
-position = Vector2(0, -70)
+position = Vector2(0, -60)
+scale = Vector2(0.2, 0.2)
+
+[node name="TimerLabel" parent="OvenArea" unique_id=404867313 instance=ExtResource("4_xlkl5")]
+visible = false
+position = Vector2(0, -80)
 scale = Vector2(0.2, 0.2)
 
 [connection signal="area_entered" from="OvenArea" to="OvenArea" method="_on_area_entered"]

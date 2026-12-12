@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://biob75uc3xiru"]
+
+[ext_resource type="Script" uid="uid://d4f8uf080b625" path="res://Scripts/timerlabel.gd" id="1_to4yy"]
+[ext_resource type="FontFile" uid="uid://cg0vmkau183yo" path="res://Art/Font/VCR_OSD_MONO_1.001.ttf" id="2_to4yy"]
+
+[node name="TimerLabel" type="Node2D" unique_id=995131323]
+script = ExtResource("1_to4yy")
+
+[node name="Label" type="Label" parent="." unique_id=786319457]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -207.0
+offset_top = 2.0
+offset_right = 208.0
+offset_bottom = 90.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_to4yy")
+theme_override_font_sizes/font_size = 100
+text = "30
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+max_lines_visible = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=1714324483]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
